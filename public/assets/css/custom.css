@@ -1,0 +1,37 @@
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.btn,
+.form-control,
+.table,
+.nav-link,
+.brand-text {
+    font-family: "Inter", sans-serif !important;
+}
+
+.pagination .page-item .page-link {
+    background-color: #fff;
+    color: #3c3d3d;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #dc3545; /* WARNA AKTIF → BIRU TOSCA */
+    border-color: #dc3545;
+    color: #fff;
+}
+
+#dataTableObat tbody tr {
+    cursor: pointer;
+}
+
+#dataTableObat tbody tr:hover {
+    background: #f0f0f0 !important;
+}
+
+.table td {
+    vertical-align: middle;
+}
